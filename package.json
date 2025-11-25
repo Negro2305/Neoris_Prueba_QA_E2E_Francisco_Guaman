@@ -1,0 +1,23 @@
+{
+  "name": "neoris_e2e",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.7.0",
+    "cypress-mochawesome-reporter": "^4.0.2"
+  },
+  "scripts": {
+  "test": "cypress run",
+  "open": "cypress open",
+  "report": "npx cypress run --reporter cypress-mochawesome-reporter"
+}
+
+}
